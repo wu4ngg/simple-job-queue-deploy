@@ -10,3 +10,6 @@ secretGenerator:
     literals:
       - user=app
       - password=secret
+images:
+  - name: ghcr.io/wu4ngg/simple-job-queue
+    newTag: 00a24777ed12bad038f6d0816205188ff5073e5d
