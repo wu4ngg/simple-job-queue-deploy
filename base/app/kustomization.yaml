@@ -3,3 +3,10 @@ kind: Kustomization
 resources:
   - receiver-deployment.yaml
   - receiver-service.yaml
+  - api-deployment.yaml
+  - api-service.yaml
+  - worker-deployment.yaml
+configMapGenerator:
+  - name: app-config
+    literals:
+      - DATABASE_URL=jdbc:postgresql://postgres:5432/simple_job_queue

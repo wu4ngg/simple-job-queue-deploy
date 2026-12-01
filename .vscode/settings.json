@@ -1,0 +1,9 @@
+{
+  "yaml.schemas": {
+    "kubernetes": [
+      "base/**/*.yaml",
+      "overlays/**/*.yaml",
+      "!**/kustomization.yaml"
+    ]
+  }
+}
