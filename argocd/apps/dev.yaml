@@ -1,0 +1,14 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: sjq-dev
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/wu4ngg/simple-job-queue-deploy.git
+    targetRevision: master
+    path: overlays/dev
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: sjq
