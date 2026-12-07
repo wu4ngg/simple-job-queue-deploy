@@ -14,5 +14,5 @@ spec:
     namespace: sjq
   syncPolicy:
     automated:
-      prune: false
+      prune: true
       selfHeal: false

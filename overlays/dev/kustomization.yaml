@@ -4,6 +4,7 @@ namespace: sjq
 resources:
   - namespace.yaml
   - ../../base
+  - prune-demo.yaml
 secretGenerator:
   - name: postgres-creds
     # DEV ONLY
