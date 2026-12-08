@@ -2,6 +2,7 @@
   "yaml.schemas": {
     "kubernetes": [
       "base/**/*.yaml",
+      "argocd/**/*.yaml",
       "overlays/**/*.yaml",
       "!**/kustomization.yaml"
     ]
