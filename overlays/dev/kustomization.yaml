@@ -2,14 +2,14 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 namespace: sjq
 resources:
-  - namespace.yaml
-  - ../../base
+- namespace.yaml
+- ../../base
+# DEV ONLY: throwaway credentials, never reuse outside the kind dev cluster
 secretGenerator:
-  - name: postgres-creds
-    # DEV ONLY
-    literals:
-      - user=app
-      - password=secret
+- literals:
+  - user=app
+  - password=secret
+  name: postgres-creds
 images:
-  - name: ghcr.io/wu4ngg/simple-job-queue
-    newTag: 00a24777ed12bad038f6d0816205188ff5073e5d
+- name: ghcr.io/wu4ngg/simple-job-queue
+  newTag: 00a24777ed12bad038f6d0816205188ff5073e5d
