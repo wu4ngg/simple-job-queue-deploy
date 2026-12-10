@@ -12,3 +12,10 @@ configMapGenerator:
   - name: app-config
     literals:
       - DATABASE_URL=jdbc:postgresql://postgres:5432/simple_job_queue
+  - name: grafana-dashboard
+    files:
+    - dashboards/simple-job-queue.json
+    options:
+      labels:
+        grafana_dashboard: "1"
+      disableNameSuffixHash: true
