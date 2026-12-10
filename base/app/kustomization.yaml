@@ -6,6 +6,7 @@ resources:
   - api-deployment.yaml
   - api-service.yaml
   - worker-deployment.yaml
+  - podmonitor.yaml
 configMapGenerator:
   - name: app-config
     literals:
