@@ -19,6 +19,9 @@ spec:
             kubeSchedulerRecording: false
             kubeControllerManager: false
             kubeProxy: false
+        grafana:
+          admin:
+            existingSecret: grafana-admin
         prometheus:
           prometheusSpec:
             storageSpec:
