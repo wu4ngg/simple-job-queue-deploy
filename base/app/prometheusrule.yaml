@@ -1,0 +1,18 @@
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: simple-job-queue
+  annotations:
+    argocd.argoproj.io/sync-options: SkipDryRunOnMissingResource=true
+spec:
+  groups:
+    - name: simple-job-queue
+      rules:
+        - alert: SjqQueueBacklog
+          expr: max(sjq_queue_depth{status="pending"}) > 100
+          for: 10m
+          labels:
+            severity: warning
+          annotations:
+            summary: Queue pending backlog too big
+            description: Queue pending depth exceeds 100 ({{ $value | humanize }}) during 10m
