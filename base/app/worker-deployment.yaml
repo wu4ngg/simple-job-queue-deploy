@@ -3,7 +3,6 @@ kind: Deployment
 metadata:
   name: worker
 spec:
-  replicas: 2
   selector:
     matchLabels:
       app.kubernetes.io/name: simple-job-queue
