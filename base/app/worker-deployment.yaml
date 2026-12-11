@@ -40,6 +40,8 @@ spec:
               valueFrom:
                 fieldRef:
                   fieldPath: metadata.name
+            - name: DATABASE_MAX_POOL_SIZE
+              value: "3"
           ports:
             - name: http
               containerPort: 8080
