@@ -8,6 +8,7 @@ resources:
   - worker-deployment.yaml
   - podmonitor.yaml
   - prometheusrule.yaml
+  - worker-scaledobject.yaml
 configMapGenerator:
   - name: app-config
     literals:
