@@ -28,9 +28,7 @@ spec:
             - name: APP_ROLE
               value: receiver
             - name: FLAKY_RECEIVER_FAIL_RATE
-              value: "0.0"
-            - name: TEST_RECEIVER_DELAY_MS
-              value: "8000"
+              value: "0.3"
           ports:
             - name: http
               containerPort: 8080
