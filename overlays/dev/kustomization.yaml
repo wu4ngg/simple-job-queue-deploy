@@ -11,7 +11,7 @@ secretGenerator:
   - password=secret
   name: postgres-creds
 images:
-- digest: sha256:e1eba00417dda6c407403a3174398fb52b0dd06c3ccd354f34caa36d94f1c561
+- digest: sha256:d0a851e07a6db964ad8d9cbc1db036aae6738f04534c8cd82ac08fa567d1919a
   name: ghcr.io/wu4ngg/simple-job-queue
   newName: ghcr.io/wu4ngg/simple-job-queue
-  newTag: 80d9f516474b23e6fef1c4c4080d83d92c25fc48
+  newTag: 1fbf80b8e0f458ea9c425baaa36f72d2ea158279
