@@ -8,7 +8,7 @@ spec:
   scaleTargetRef:
     name: worker
   minReplicaCount: 1
-  maxReplicaCount: 1
+  maxReplicaCount: 6
   fallback:
     behavior: static
     failureThreshold: 3
